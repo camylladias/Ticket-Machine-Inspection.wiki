@@ -4,3 +4,4 @@
 * [Diagramas](https://github.com/camylladias/Ticket-Machine-Inspection/wiki/Diagramas)
 * [Especificação dos Casos de Uso](https://github.com/camylladias/Ticket-Machine-Inspection/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
 * [Protótipo](https://github.com/camylladias/Ticket-Machine-Inspection/wiki/Prot%C3%B3tipo)
+* [Inspeção](https://github.com/camylladias/Ticket-Machine-Inspection/wiki/Inspe%C3%A7%C3%A3o)
