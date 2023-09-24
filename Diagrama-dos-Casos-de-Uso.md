@@ -1,0 +1,1 @@
+![](https://github.com/camylladias/Ticket-Machine-Inspection/blob/master/img/casos-de-uso.png?raw=true)
