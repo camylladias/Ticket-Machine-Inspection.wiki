@@ -11,6 +11,6 @@
 ![](https://github.com/camylladias/Ticket-Machine-Inspection/blob/master/img/d-sequencia-solicitar-bilhete.png?raw=true)
 ***
 ## Diagrama de Sequência – Solicitar troco
-![](https://github.com/camylladias/Ticket-Machine-Inspection/blob/master/img/d-sequencia-solicitar-troco.png?raw=true)
+![](https://github.com/camylladias/Ticket-Machine-Inspection/blob/master/img/d-sequencia-solicitar-troco.png?raw=true)<br><br>
 _É importante salientar que estes diagramas representam apenas o fluxo principal dos casos 
 de uso._
