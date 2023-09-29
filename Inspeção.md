@@ -1,17 +1,18 @@
 _Crie um relatório com o resultado da inspeção. Liste os defeitos e apresente onde foram encontrados. Classifique os defeitos por categoria e quanto à severidade._
 
 ## Tabela 1. Defeitos de requisitos
-| ID  | REQUISITO     | SEÇÃO                     | DESCRIÇÃO                                                                                                                             | TIPO DO DEFEITO | SEVERIDADE | ISSUES |
-| --- | ------------- | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | --------------- | ---------- | ------ |
-| 1   | CSU01         | Inserir dinheiro (Sumário)| Deve aceitar mais de uma nota papel-moeda. Fazendo com que a ação seja repetida quantas vezes o cliente necessitar para atingir o valor da passagem. | Fato incorreto  | Alta       |        |
-| 2   | CSU01         | Fluxo Principal (Ações do Sistema 4) | A ação 4 do sistema deveria ocorrer após a ação 5 do sistema.                                                                   | Ambiguidade     | Média      |        |
-| 3   | CSU01         | Fluxo Principal (Ações do Sistema 5) | A ação 5 do sistema deveria ocorrer depois da ação 3 de validação de nota.                                                         | Ambiguidade     | Média      |        |
-| 4   | CSU01         | Fluxo Principal (Ações do Sistema 6) | Não fica muito claro se o saldo total/disponível é o que o cliente inseriu para apenas uma passagem ou se é a soma de todo o valor coletado pela máquina. | Ambiguidade | Alta |        |
-| 5   | CSU02         | Fluxo de Exceção (Ações do Sistema 2) | Volta para ação 1 do ator do fluxo principal do CSU01 - Inserir Dinheiro, já que deveria solicitar a quantidade de dinheiro suficiente para emissão da passagem. | Omissão | Alta | |
-| 6   | Diagrama de Classe | Principal (TicketMachine) | Não especificado na classe algum método de comunicação com o cliente.                                                             | Omissão | Alta | |
-| 7   | Diagrama de Classe | Principal (TicketMachine) | Não tem validação da veracidade da nota dentro da classe TicketMachine.                                                              | Omissão | Alta | |
-| 8   | Diagrama de Sequência | Inserir Dinheiro | Não fica claro a diferença entre a inserção de valor total da passagem e o valor total coletado pela máquina.                               | Ambiguidade | Média | |
-| 9   | Diagrama de Sequência | Solicitar Bilhete | Não fica claro a diferença do saldo do cliente e do valor coletado pela máquina.                                                       | Ambiguidade | Média | |
+| REQUISITO     | SEÇÃO                     | DESCRIÇÃO                                                                                                                             | TIPO DO DEFEITO | SEVERIDADE |
+| ------------- | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | --------------- | ---------- |
+| CSU01         | Inserir dinheiro (Sumário)| Deve aceitar mais de uma nota papel-moeda. Fazendo com que a ação seja repetida quantas vezes o cliente necessitar para atingir o valor da passagem. | Fato incorreto  | Alta       |
+| CSU01         | Fluxo Principal (Ações do Sistema 4) | A ação 4 do sistema deveria ocorrer após a ação 5 do sistema.                                                                   | Ambiguidade     | Média      |
+| CSU01         | Fluxo Principal (Ações do Sistema 5) | A ação 5 do sistema deveria ocorrer depois da ação 3 de validação de nota.                                                         | Ambiguidade     | Média      |
+| CSU01         | Fluxo Principal (Ações do Sistema 6) | Não fica muito claro se o saldo total/disponível é o que o cliente inseriu para apenas uma passagem ou se é a soma de todo o valor coletado pela máquina. | Ambiguidade | Alta |
+| CSU02         | Fluxo de Exceção (Ações do Sistema 2) | Volta para ação 1 do ator do fluxo principal do CSU01 - Inserir Dinheiro, já que deveria solicitar a quantidade de dinheiro suficiente para emissão da passagem. | Omissão | Alta |
+| Diagrama de Classe | Principal (TicketMachine) | Não especificado na classe algum método de comunicação com o cliente.                                                             | Omissão | Alta |
+| Diagrama de Classe | Principal (TicketMachine) | Não tem validação da veracidade da nota dentro da classe TicketMachine.                                                              | Omissão | Alta |
+| Diagrama de Sequência | Inserir Dinheiro | Não fica claro a diferença entre a inserção de valor total da passagem e o valor total coletado pela máquina.                               | Ambiguidade | Média |
+| Diagrama de Sequência | Solicitar Bilhete | Não fica claro a diferença do saldo do cliente e do valor coletado pela máquina.                                                       | Ambiguidade | Média |
+
 
 
 ***
